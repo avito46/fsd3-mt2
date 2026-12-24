@@ -24,8 +24,10 @@ Full Stack Development – MT2 Practical Examination project (`fsd3-mt2`). A web
 
 ## Deployment
 
-- **Backend Base URL:** [https://fsd3-mt2-exvl.onrender.com/](https://fsd3-mt2-exvl.onrender.com/)
-- **Frontend URL:** [http://localhost:5173/](http://localhost:5173/) *(update with your Render Static Site URL once deployed)*  
+## Live Deployment (Render)
+
+- **Frontend:** https://fsd3-mt2-frontend-wrrx.onrender.com/
+- **Backend:** https://fsd3-mt2-backend-0gbd.onrender.com  
 
 ## Tech Stack
 
