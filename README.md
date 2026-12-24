@@ -21,6 +21,10 @@ Full Stack Development – MT2 Practical Examination project (`fsd3-mt2`). A web
 3. **Dashboard**
    - Displays total number of events
    - Displays total number of registrations
+## Deployment
+
+- **Frontend URL:** [http://localhost:5173/](http://localhost:5173/) *(local)*
+- **Backend API URL:** [http://localhost:5000/api](http://localhost:5000/api) *(local)*   
 
 ## Tech Stack
 
