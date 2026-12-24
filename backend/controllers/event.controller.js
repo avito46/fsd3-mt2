@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const Event = require('./models/Event');
+const Event = require('../models/Event');
 const Registration = require('../models/Registration');
 
 const createEvent = async (req, res) => {
